@@ -45,3 +45,15 @@
 ::selection {
   background-color: {{ colors.primary.default.hex }}55;
 }
+
+/* Zen escribe el tema de cada espacio en estos elementos: hay que ganarle ahí, no en :root. */
+.zen-browser-generic-background {
+  --zen-main-browser-background: {{ colors.surface_container.default.hex }} !important;
+  --zen-main-browser-background-old: {{ colors.surface_container.default.hex }} !important;
+  --zen-main-browser-background-toolbar: {{ colors.surface_container.default.hex }} !important;
+  --zen-main-browser-background-toolbar-old: {{ colors.surface_container.default.hex }} !important;
+}
+:root, zen-workspace {
+  --zen-primary-color: {{ colors.primary.default.hex }} !important;
+  --toolbox-textcolor: {{ colors.on_surface.default.hex }} !important;
+}
